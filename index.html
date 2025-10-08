@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard SPA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- SIGNUP SECTION -->
+  <section id="signupSection" class="auth-section">
+    <h1>Create Account</h1>
+    <form id="signupForm">
+      <input type="email" id="signupEmail" placeholder="Enter your email" required>
+      <input type="password" id="signupPassword" placeholder="Create password" required>
+      <button type="submit">Sign Up</button>
+    </form>
+    <p>Already have an account? <a href="#" id="goToLogin">Login</a></p>
+  </section>
+
+  <!-- LOGIN SECTION -->
+  <section id="loginSection" class="auth-section" style="display:none;">
+    <h1>Login</h1>
+    <form id="loginForm">
+      <input type="email" id="loginEmail" placeholder="Enter your email" required>
+      <input type="password" id="loginPassword" placeholder="Enter your password" required>
+      <button type="submit">Login</button>
+    </form>
+    <p>Don't have an account? <a href="#" id="goToSignup">Sign Up</a></p>
+  </section>
+
+  <!-- DASHBOARD SECTION -->
+  <section id="dashboardSection" style="display:none;">
+    <header>
+      <h1>Student Course Dashboard</h1>
+      <div class="header-actions">
+        <input type="text" id="searchBox" placeholder="Search course...">
+        <button id="logoutBtn">Logout</button>
+      </div>
+    </header>
+    <main id="courseContainer" class="course-container"></main>
+    <footer>
+      <p>© 2025 Student Dashboard | Built by Lokesh Borse</p>
+    </footer>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
